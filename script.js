@@ -88,18 +88,25 @@ const preview=document.createElement("dialog");
 preview.id="previewDialog";
 preview.setAttribute("aria-label","Product preview");
 document.body.append(preview);
+let previewQuantity=1;
 function showPreview(id){
+ previewQuantity=1;
  const p=products.find(item=>item.id===Number(id));
  if(!p)return;
- preview.innerHTML=`<button class="close" aria-label="Close preview">×</button><div class="preview-layout"><img src="${p.img}" alt="${p.name}"><div class="preview-copy"><p class="kicker">${p.cat.toUpperCase()} · ELVÉRA</p><h2>${p.name}</h2><p class="preview-price">${fmt(p.price)}</p><p class="preview-description">${p.description}</p><button data-preview-add="${p.id}">ADD TO BAG +</button></div></div>`;
+ preview.innerHTML=`<button class="close" aria-label="Close preview">×</button><div class="preview-layout"><img src="${p.img}" alt="${p.name}"><div class="preview-copy"><p class="kicker">${p.cat.toUpperCase()} · ELVÉRA</p><h2>${p.name}</h2><p class="preview-price">${fmt(p.price)}</p><p class="preview-description">${p.description}</p><div class="preview-quantity"><span>Quantity</span><button data-quantity="-1" aria-label="Decrease quantity">−</button><span class="quantity-count">1</span><button data-quantity="1" aria-label="Increase quantity">+</button></div><button data-preview-add="${p.id}">ADD TO BAG +</button></div></div>`;
  preview.querySelector(".close").onclick=()=>preview.close();
  preview.showModal();
 }
 document.addEventListener("click",e=>{
  const view=e.target.closest("[data-preview]");
  if(view)showPreview(view.dataset.preview);
+ const step=e.target.closest("[data-quantity]");
+ if(step){
+   previewQuantity=Math.min(10,Math.max(1,previewQuantity+Number(step.dataset.quantity)));
+   preview.querySelector(".quantity-count").textContent=previewQuantity;
+ }
  const add=e.target.closest("[data-preview-add]");
- if(add){const p=products.find(item=>item.id===Number(add.dataset.previewAdd));if(p){bag.push(p);updateBag();preview.close();toast(p.name+" added to your bag")}}
+ if(add){const p=products.find(item=>item.id===Number(add.dataset.previewAdd));if(p){for(let i=0;i<previewQuantity;i++)bag.push(p);updateBag();preview.close();toast(p.name+" added to your bag")}}
 });
 preview.addEventListener("click",e=>{if(e.target===preview)preview.close()});
 const progress=document.createElement("div");

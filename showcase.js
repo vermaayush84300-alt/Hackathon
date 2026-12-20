@@ -60,7 +60,7 @@
  const dots=[...hero.querySelectorAll(".hero-dots button")];
  const play=hero.querySelector(".hero-play");
  const progress=hero.querySelector(".hero-progress span");
- const names=["Signature Ring Edit","Temple Gold Bridal Set","Earrings Edit","Oxidised Silver Edit","Silver Filigree Set"];
+ const names=["Temple Gold Bridal Set","Signature Ring Edit","Earrings Edit","Oxidised Silver Edit","Silver Filigree Set"];
  let index=0,timer,hover=false,focus=false,paused=false;
  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
  function show(n){
@@ -69,7 +69,7 @@
    dots.forEach((dot,i)=>dot.setAttribute("aria-current",String(i===index)));
    hero.querySelector(".hero-number").textContent=String(index+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0");
    hero.querySelector(".hero-feature-name").textContent=names[index];
-   hero.querySelector(".hero-feature-link").dataset.category=["Rings","Necklaces","Earrings","Necklaces","Necklaces"][index];
+   hero.querySelector(".hero-feature-link").dataset.category=["Necklaces","Rings","Earrings","Necklaces","Necklaces"][index];
  }
  function schedule(){
    clearTimeout(timer);
