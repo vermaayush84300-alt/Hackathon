@@ -1,0 +1,72 @@
+.curator{background:#30232d;color:#f6f1eb;padding-top:85px;padding-bottom:90px}
+.curator-heading,.curator-panel{max-width:1100px;margin:0 auto}
+.curator-heading{margin-bottom:30px}
+.curator-heading .kicker{color:#d1ad8b;margin-bottom:10px}
+.curator-heading h2{font-size:clamp(42px,5vw,72px)}
+.curator-heading>p:last-child{font-size:17px;color:#d7c8cc;margin:14px 0 0}
+.curator-panel{background:#f2ede6;color:#302630;padding:clamp(22px,3.5vw,50px)}
+.curator-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.curator-fields label{display:flex;flex-direction:column;gap:12px;font-size:11px;letter-spacing:1.2px;color:#806c60}
+.curator-fields select{width:100%;border:0;border-bottom:1px solid #bda891;background:transparent;color:#302630;padding:12px 5px;font-size:15px;letter-spacing:0;cursor:pointer}
+.curator-submit{margin-top:26px;padding:17px 24px;border:1px solid #ad8b67;background:#30232d;color:white;font-size:12px;letter-spacing:1.2px;cursor:pointer;transition:background .25s,transform .25s}
+.curator-submit span{margin-left:22px;color:#e0bd91}
+.curator-submit:hover{background:#493440;transform:translateY(-2px)}
+.curator-results{margin-top:28px}
+.curator-result-label{font-size:11px;letter-spacing:1.4px;color:#806c60}
+.curator-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.curator-card{background:#e8e0d7;min-width:0;animation:curatorIn .4s ease both}
+@keyframes curatorIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.curator-image{display:block;width:100%;aspect-ratio:1.8;border:0;padding:0;overflow:hidden;background:#d8cbbd;cursor:pointer}
+.curator-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.curator-image:hover img{transform:scale(1.04)}
+.curator-card-copy{padding:14px}
+.curator-card-copy h3{font:400 clamp(19px,1.8vw,26px)/1.15 "Playfair Display",serif;margin:0 0 10px}
+.curator-card-copy>div{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;flex-wrap:wrap}
+.curator-empty{font-size:16px;line-height:1.6}
+@media(max-width:700px){
+ .curator-fields,.curator-grid{grid-template-columns:1fr}
+ .curator-fields{gap:15px}
+ .curator-image{aspect-ratio:2}
+}
+@media(prefers-reduced-motion:reduce){.curator-card{animation:none}.curator-image img,.curator-submit{transition:none}}
+
+/* Compact selector */
+.curator{padding-top:52px;padding-bottom:56px}
+.curator-heading,.curator-panel{max-width:880px}
+.curator-heading{margin-bottom:20px}
+.curator-heading h2{font-size:clamp(36px,4vw,52px)}
+.curator-heading>p:last-child{font-size:15px;margin-top:9px}
+.curator-panel{padding:clamp(18px,2.5vw,32px)}
+.curator-fields{gap:16px}
+.curator-fields label{gap:6px}
+.curator-fields select{padding:9px 4px;font-size:14px}
+.curator-submit{margin-top:16px;padding:12px 18px}
+.curator-results{margin-top:17px}
+.curator-result-label{margin:0 0 9px}
+.curator-grid{gap:12px}
+.curator-card-copy{padding:10px 12px}
+.curator-card-copy h3{font-size:clamp(18px,1.6vw,21px);margin-bottom:5px}
+.curator-card-copy>div{font-size:13px}
+@media(max-width:700px){
+ .curator{padding-top:36px;padding-bottom:38px}
+ .curator-grid{gap:10px}
+}
+
+/* Show the entire image in recommendation cards */
+.curator-image{aspect-ratio:4 / 3;position:relative;background:#e8e0d7}
+.curator-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:none}
+.curator-image:hover img{transform:none}
+
+/* Editorial introduction beside the selector */
+.curator{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,2fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(36px,4vw,64px) max(6%,calc((100% - 1200px)/2))}
+.curator-heading,.curator-panel{width:100%;max-width:none;margin:0}
+.curator-heading h2{font-size:clamp(38px,4vw,58px);line-height:1.04}
+.curator-heading>p:not(.kicker){font-size:16px;line-height:1.6;color:#e1d4d5;margin:14px 0}
+.curator-guide{border-top:1px solid #a88b735e;margin-top:22px;padding-top:12px;color:#cbbbc0;font-size:14px;line-height:1.6}
+.curator-guide p{margin:0 0 10px}
+.curator-guide ol{margin:0;padding-left:20px}
+.curator-guide li{padding-left:3px;margin:3px 0}
+@media(max-width:900px){
+ .curator{grid-template-columns:1fr;gap:20px;padding:34px 6%}
+ .curator-guide{margin-top:12px}
+}

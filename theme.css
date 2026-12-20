@@ -1,0 +1,69 @@
+/* ELVÉRA dark plum, ivory and champagne palette */
+:root{
+ --maroon:#38232b;
+ --maroon-deep:#23171c;
+ --plum:#38232b;
+ --purple:#94764c;
+ --white:#f8f4ec;
+ --skin:#e3ca94;
+ --blush:#f3ede5;
+ --text:#302127;
+ --muted:#705e61;
+ --line:#b99d6b;
+ --gold:#e3ca94;
+ --ink:var(--maroon-deep);
+}
+body{background:var(--white);color:var(--text)}
+.topline,footer{background:var(--maroon-deep);color:var(--white)}
+.hero{background:linear-gradient(125deg,var(--maroon-deep),var(--maroon));color:var(--white)}
+.header{color:var(--white);border-color:#fff4}
+.hero .kicker,.hero-desc,.hero-edition,.hero-photo-caption,.vertical-note{color:#f8f4ec}
+.hero h1 em,.atelier h2 em,.newsletter h2 em{color:var(--skin)}
+.kicker,.p-cat,.catalog-note,.section-head>p{color:var(--muted)}
+.section h2 em,.newsletter h2 em,blockquote em{color:var(--maroon)}
+.hero h1 em,.atelier h2 em{color:var(--skin)}
+.ticker{background:var(--skin);color:var(--maroon-deep)}
+.ticker b,.manifesto-star{color:var(--maroon)}
+.manifesto,.collections{background:var(--white)}
+.products,.editorial{background:var(--blush)}
+.newsletter{background:var(--skin)}
+.atelier,.curator{background:linear-gradient(120deg,var(--maroon-deep),var(--maroon));color:var(--white)}
+.atelier-copy .kicker,.curator-heading .kicker{color:var(--skin)}
+.atelier-copy>p:not(.kicker),.curator-heading>p:not(.kicker),.curator-guide{color:#f8f4ec}
+.curator-heading h2 em,.atelier h2 em{color:var(--skin)}
+.curator-panel,.preview-layout,.overlay,.bag-panel,#previewDialog{background:var(--white);color:var(--text)}
+.curator-card,.curator-image,.product-image,.collection img{background:var(--blush)}
+.curator-fields select,.sort-control select{color:var(--maroon-deep);border-color:var(--line)}
+.curator-fields label,.curator-result-label,.sort-control{color:var(--muted)}
+.curator-submit,.preview-copy button,.card-add:hover{background:var(--maroon);color:var(--white)}
+.curator-submit:hover{background:var(--plum)}
+.cta,.light-cta{border-color:var(--skin);color:var(--white)}
+.cta:hover,.light-cta:hover,.outline-cta:hover,.add:hover{background:var(--maroon);color:var(--white)}
+.outline-cta,.underlink,.card-add,.email-row,.filters button.active{border-color:var(--line)}
+.card-add,.filters button.active,.filters button:hover{color:var(--maroon)}
+.product-tag,.wish,.add{background:var(--white);color:var(--maroon-deep)}
+.wish:hover,.wish.liked{background:var(--maroon);color:var(--white)}
+.c-title em,.c-title b{color:var(--skin)}
+.showcase{background:var(--blush)}
+.showcase-copy h2 em{color:var(--maroon)}
+.showcase-copy>p:not(.kicker),.preview-description{color:var(--muted)}
+.showcase-controls button,.showcase-dots button{border-color:var(--line);color:var(--maroon)}
+.showcase-dots button[aria-current=true]{background:var(--maroon)}
+.showcase-arrows button:hover{background:var(--maroon);color:var(--white)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline-color:var(--purple)}
+
+/* Keep interface surfaces within the maroon and white palette. */
+.showcase-controls,.curator-card-copy,.product-info{color:var(--text)}
+.showcase-arrows button,.curator-submit,.preview-copy button{border-color:var(--maroon)}
+.curator-fields select,.sort-control select{background:var(--white)}
+.newsletter{background:var(--blush);color:var(--maroon-deep)}
+.newsletter h2 em{color:var(--maroon)}
+.hero .kicker,.curator-heading .kicker,.atelier-copy .kicker{color:var(--white)}
+
+/* Champagne details on the dark editorial surfaces. */
+.hero{background:linear-gradient(115deg,#281a20,#21151a)}
+.hero .kicker,.curator-heading .kicker,.atelier-copy .kicker{color:var(--gold)}
+.hero-desc,.hero-edition,.hero-photo-caption,.vertical-note{color:#e5dcd2}
+.hero h1 em,.atelier h2 em,.curator-heading h2 em{color:var(--gold)}
+.ticker{background:var(--blush);color:var(--maroon-deep)}
+.newsletter{background:var(--blush)}

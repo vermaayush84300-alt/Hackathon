@@ -1,0 +1,127 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f1eb;color:#211a20;font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.topline{height:29px;background:#211a20;color:#f7f0e9;display:flex;align-items:center;justify-content:center;gap:15px;font-size:8px;letter-spacing:1.8px}.topline span{color:#c6a878}.header{height:88px;padding:0 6%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;position:absolute;z-index:5;top:29px;left:0;right:0;color:#fff;border-bottom:1px solid #ffffff40}.nav{display:flex;gap:28px;align-items:center}.nav a,.nav button{font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.nav button{background:none;border:0;color:inherit;cursor:pointer}.nav-b{justify-content:flex-end}.nav sup{font-size:8px}.brand{font:500 35px "Playfair Display",serif;letter-spacing:7px;text-align:center;line-height:.9}.brand small{display:block;font:7px "DM Sans";letter-spacing:2px;margin-top:10px}.hamb{display:none}.hero{min-height:730px;height:calc(100vh - 29px);max-height:900px;background:#302630;color:#fff;display:grid;grid-template-columns:46% 54%;position:relative;overflow:hidden}.hero-text{padding:190px 0 70px 15%;position:relative;z-index:2}.kicker{font-size:8px;letter-spacing:2.3px;color:#a88c99;font-weight:600;margin:0 0 22px}.hero .kicker{color:#d5bdc4}.hero h1{font:clamp(72px,8vw,120px)/.87 "Playfair Display",serif;letter-spacing:-4px;font-weight:400;margin:0 0 30px}.hero h1 em,.section h2 em,.atelier h2 em,.newsletter h2 em,blockquote em{color:#c8a77d;font-weight:400}.hero-desc{font:14px/1.9 "Playfair Display";color:#e0d6d9;margin-bottom:34px}.cta,.light-cta{display:inline-flex;gap:25px;align-items:center;padding:16px 20px;border:1px solid #b99b82;font-size:8px;letter-spacing:1.4px;transition:.3s}.cta:hover{background:#c8a77d;color:#211a20}.hero-edition{position:absolute;bottom:48px;font-size:8px;letter-spacing:2px;color:#b9aab1}.hero-photo{position:relative;margin:112px 9% 48px 0;overflow:visible}.hero-photo img{height:100%;width:100%;object-fit:cover;object-position:center;filter:saturate(.75)}.hero-photo:after{content:"";position:absolute;inset:14px;border:1px solid #ffffff70;pointer-events:none}.photo-stamp{position:absolute;left:-48px;bottom:17%;background:#f6f1eb;color:#302630;padding:17px 23px;font:15px/1.2 "Playfair Display";letter-spacing:1px}.photo-stamp em{color:#9c775f}.hero-photo-caption{position:absolute;bottom:-23px;right:0;font-size:7px;letter-spacing:1.7px;color:#d0c2c6}.vertical-note{position:absolute;right:2%;top:44%;writing-mode:vertical-rl;font-size:7px;letter-spacing:2px;color:#d0c2c6}.ticker{background:#d8c5c5;overflow:hidden;white-space:nowrap;padding:14px 0;color:#33262e}.ticker div{font:italic 17px "Playfair Display";letter-spacing:2px;animation:marquee 30s linear infinite}.ticker b{color:#a67d65;padding:0 25px}@keyframes marquee{to{transform:translateX(-45%)}}.section{padding:115px 9%}.manifesto{text-align:center;max-width:1050px;margin:auto;position:relative}.section h2,.atelier h2,.newsletter h2{font:clamp(48px,5.5vw,75px)/1 "Playfair Display";font-weight:400;letter-spacing:-1.5px;margin:0}.manifesto>p:not(.kicker){max-width:470px;margin:25px auto 26px;font:15px/1.9 "Playfair Display";color:#786d72}.underlink{font-size:8px;letter-spacing:1.6px;border-bottom:1px solid #ad9994;padding-bottom:9px}.manifesto-star{position:absolute;right:7%;top:27%;font-size:32px;color:#c3a47e}.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:42px}.section-head .kicker{margin-bottom:15px}.section-head h2{font-size:62px}.section-head>p{font:14px/1.7 "Playfair Display";color:#81747a}.collection-layout{display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:310px 310px;gap:18px}.collection{position:relative;overflow:hidden;color:white;background:#d8c9c5}.collection img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1);display:block}.collection:hover img{transform:scale(1.07)}.collection:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1b131a9c,transparent 60%)}.c-one{grid-row:span 2}.c-num,.c-title{position:absolute;z-index:1;left:25px}.c-num{top:22px;font-size:8px;letter-spacing:2px}.c-title{bottom:25px;font:34px/.98 "Playfair Display"}.c-title em{color:#e4c8a7}.c-title b{font:16px "DM Sans";margin-left:14px}.filters{display:flex;gap:20px}.filters button{background:none;border:0;border-bottom:1px solid transparent;padding:8px 0;color:#8e8085;font-size:8px;letter-spacing:1.3px;cursor:pointer}.filters button.active,.filters button:hover{border-color:#a17f6b;color:#302630}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-image{height:320px;position:relative;overflow:hidden;background:#e8dfd9}.product-image img{height:100%;width:100%;object-fit:cover;transition:transform .7s,filter .7s}.product-card:hover img{transform:scale(1.06);filter:brightness(.92)}.product-tag{position:absolute;top:13px;left:13px;background:#f6f1eb;padding:7px 9px;font-size:7px;letter-spacing:1.3px}.add{position:absolute;left:12px;right:12px;bottom:12px;background:#f6f1eb;border:0;padding:13px;font-size:8px;letter-spacing:1.4px;opacity:0;transform:translateY(12px);transition:.3s;cursor:pointer}.product-card:hover .add{opacity:1;transform:none}.product-meta{display:flex;justify-content:space-between;padding:13px 1px}.p-name{font:19px "Playfair Display"}.p-cat{font-size:7px;letter-spacing:1.2px;color:#998c90;margin-top:5px}.p-price{font-size:9px;padding-top:4px}.center{text-align:center;margin-top:45px}.outline-cta{display:inline-block;border:1px solid #b7a5a0;padding:16px 22px;font-size:8px;letter-spacing:1.4px;transition:.3s}.outline-cta:hover{background:#302630;color:#fff}.atelier{display:grid;grid-template-columns:54% 46%;background:#302630;color:#fff;min-height:580px}.atelier-image{min-height:580px;overflow:hidden}.atelier-image img{width:100%;height:100%;object-fit:cover}.atelier-copy{padding:16% 13%;position:relative}.atelier-copy .kicker{color:#c4a994}.atelier h2{font-size:65px}.atelier-copy>p:not(.kicker){font:15px/1.9 "Playfair Display";color:#d8cdd0;margin:28px 0}.light-cta{color:#fff}.light-cta:hover{background:#c8a77d;color:#211a20}.atelier-index{position:absolute;bottom:28px;right:30px;font-size:7px;letter-spacing:2px;color:#c3b3b8}.editorial{text-align:center;background:#e9dedb}.quote-symbol{font:100px/.8 "Playfair Display";color:#b18b77;margin-top:35px}.editorial blockquote{font:clamp(38px,5vw,67px)/1.1 "Playfair Display";margin:0}.quote-by{font-size:8px;letter-spacing:2px;color:#88767b;margin-top:25px}.newsletter{padding:85px 12%;display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center;background:#d9c6c7}.newsletter h2{font-size:60px}.newsletter>div>p:last-child{font:14px "Playfair Display";color:#796d71;margin-top:20px}.newsletter label{font-size:8px;letter-spacing:1.7px}.email-row{display:flex;border-bottom:1px solid #927e82;margin-top:12px}.email-row input{flex:1;border:0;background:none;padding:14px 0;outline:0;font:15px "Playfair Display"}.email-row button{border:0;background:none;font-size:22px;cursor:pointer}.newsletter small{font-size:9px;color:#84767a;display:block;margin-top:13px}#formMessage{font-size:11px}footer{background:#211a20;color:#f7f0e9;padding:58px 8% 23px}.footer-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:60px}.footer-brand{font-size:42px}.footer-top>p{font:italic 21px/1.2 "Playfair Display";color:#d9c7c6}.footer-top>p em{color:#c8a77d}.backtop{font-size:8px;letter-spacing:1.4px}.footer-bottom{border-top:1px solid #51464d;padding-top:22px;display:flex;justify-content:space-between;gap:20px;font-size:7px;letter-spacing:1.3px;color:#c7b9bd}.footer-bottom div{display:flex;gap:23px}.overlay,.bag-panel{position:fixed;z-index:30;background:#f6f1eb;box-shadow:0 10px 50px #0002;transition:.4s}.overlay{top:0;left:0;right:0;padding:90px 12%;transform:translateY(-110%)}.overlay.open{transform:none}.overlay input{width:100%;font:38px "Playfair Display";padding:14px 0;border:0;border-bottom:1px solid #ad9994;background:none;outline:0}.overlay small{font-size:8px;letter-spacing:1.5px;color:#92858a}.close{position:absolute;right:30px;top:20px;border:0;background:none;font-size:30px;cursor:pointer}.bag-panel{top:0;right:0;height:100%;width:min(420px,100%);padding:75px 35px 30px;transform:translateX(110%)}.bag-panel.open{transform:none}.bag-panel h3{font:32px "Playfair Display";margin:0 0 25px}.bag-line{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #e1d6d1;font-size:11px}.bag-total{display:flex;justify-content:space-between;border-top:1px solid #aa9893;margin-top:25px;padding-top:18px;font-size:9px;letter-spacing:1px}.bag-panel>small{display:block;margin-top:20px;color:#918489}.scrim{position:fixed;inset:0;background:#100b10a6;z-index:25;opacity:0;pointer-events:none;transition:.3s}.scrim.show{opacity:1;pointer-events:auto}.toast{position:fixed;z-index:40;bottom:25px;left:50%;transform:translate(-50%,20px);background:#211a20;color:white;padding:13px 20px;font-size:10px;opacity:0;transition:.3s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}.hero .reveal{animation:heroIn .9s both}.hero .reveal:nth-child(2){animation-delay:.12s}.hero .reveal:nth-child(3){animation-delay:.24s}.hero .reveal:nth-child(4){animation-delay:.36s}@keyframes heroIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}@media(max-width:900px){.header{padding:0 4%}.nav{gap:14px}.nav a,.nav button{font-size:8px}.brand{font-size:29px;letter-spacing:5px}.hero-text{padding-left:9%}.hero h1{font-size:88px}.section{padding:85px 6%}.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:340px}.atelier-copy{padding:14% 9%}.atelier h2{font-size:54px}}@media(max-width:620px){.topline{font-size:6px;letter-spacing:1px}.header{height:72px;grid-template-columns:35px 1fr 70px}.hamb{display:flex;flex-direction:column;gap:5px;border:0;background:none}.hamb i{width:20px;height:1px;background:white}.nav-a{display:none;position:absolute;top:72px;left:0;right:0;background:#302630;padding:24px;flex-direction:column;align-items:flex-start}.nav-a.open{display:flex}.nav-b{gap:10px}.nav-b a{display:none}.brand{font-size:25px;letter-spacing:4px}.brand small{font-size:6px;letter-spacing:1px}.hero{height:auto;min-height:0;display:flex;flex-direction:column;padding-bottom:45px}.hero-text{padding:140px 9% 35px}.hero h1{font-size:80px}.hero-photo{height:420px;margin:0 8% 25px 13%}.vertical-note{display:none}.photo-stamp{left:-35px}.hero-edition{bottom:14px}.section{padding:70px 7%}.section h2,.section-head h2{font-size:52px}.manifesto-star{right:0;top:15%}.collection-layout{grid-template-columns:1fr 1fr;grid-template-rows:260px 220px;gap:10px}.c-one{grid-column:span 2;grid-row:auto}.c-title{font-size:26px;left:15px;bottom:16px}.c-num{left:15px;top:14px;font-size:7px}.section-head{align-items:flex-start;flex-direction:column;gap:18px}.filters{gap:15px;flex-wrap:wrap}.product-grid{gap:23px 12px}.product-image{height:230px}.p-name{font-size:17px}.add{opacity:1;transform:none;padding:9px;font-size:7px}.atelier{grid-template-columns:1fr}.atelier-image{min-height:370px}.atelier-copy{padding:65px 9% 80px}.atelier h2{font-size:58px}.newsletter{grid-template-columns:1fr;gap:25px;padding:65px 8%}.newsletter h2{font-size:54px}.footer-top{flex-wrap:wrap;gap:18px;padding-bottom:40px}.footer-top>p{font-size:17px}.footer-bottom{flex-wrap:wrap;line-height:2}.footer-bottom div{width:100%;order:3;flex-wrap:wrap;gap:15px}.editorial blockquote{font-size:39px}.ticker div{font-size:14px}}
+
+/* Expanded ecommerce catalogue */
+.catalog-note{font:14px/1.7 "Playfair Display",serif;color:#897b7c;margin:-22px 0 28px}.product-image{background:#e8dfd9}.product-image.image-fallback:after{content:"ELVÉRA  ·  FINE JEWELLERY";position:absolute;inset:0;display:grid;place-items:center;color:#9c887e;font:italic 17px "Playfair Display",serif;letter-spacing:1px}.wish{position:absolute;right:13px;top:12px;width:34px;height:34px;border:0;border-radius:50%;background:#f6f1eb;color:#302630;font-size:21px;line-height:1;cursor:pointer;z-index:2;transition:.25s}.wish:hover,.wish.liked{background:#302630;color:#fff}.p-rating{font-size:9px;letter-spacing:1px;color:#a47c55;margin-top:8px}.p-rating span{color:#96898a;letter-spacing:0}.empty-results{grid-column:1/-1;padding:45px 0;text-align:center;font:20px "Playfair Display",serif;color:#84777a}.product-card{min-width:0}.product-meta{gap:8px}.p-price{white-space:nowrap;font-size:11px}@media(max-width:620px){.catalog-note{margin:-10px 0 20px}.wish{width:31px;height:31px}.p-rating{font-size:8px}}
+
+/* Clean catalogue presentation */
+.hero-photo{background:#f1f1f1;overflow:hidden}
+.hero-photo img{object-fit:contain;filter:none;padding:5%}
+.hero-photo:after,.photo-stamp{display:none}
+.collection-layout{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto;gap:20px}
+.collection,.c-one{grid-row:auto;display:flex;flex-direction:column;overflow:hidden;background:transparent;color:#302630}
+.collection img{height:auto;aspect-ratio:1 / 1;object-fit:contain;background:#eee9e3;transition:opacity .25s}
+.collection:hover img{transform:none;opacity:.9}
+.collection:after{display:none}
+.c-num,.c-title{position:static;display:block}
+.c-num{order:2;margin-top:5px;color:#81747a}
+.c-title{order:1;font:24px/1.2 "Playfair Display",serif;margin-top:12px}
+.c-title em{color:#8a6855}
+.c-title b{float:right}
+.product-image{height:auto;aspect-ratio:1 / 1;background:#eee9e3}
+.product-image img{object-fit:contain}
+.product-card:hover img{transform:none;filter:none}
+.add{opacity:1;transform:none}
+.atelier-image{background:#102a35;display:flex;align-items:center;justify-content:center;height:580px;min-height:0}
+.atelier-image img{object-fit:contain;width:100%;height:100%;max-height:580px}
+@media(max-width:900px){.collection-layout{grid-template-columns:repeat(2,minmax(0,1fr))}.product-image{height:auto}}
+@media(max-width:620px){.collection-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.c-one{grid-column:auto}.c-title{font-size:21px}.c-num{font-size:6px}.hero-photo{height:340px}.atelier-image{height:360px}.product-image{height:auto}}
+
+/* Motion and interaction */
+:root{--gold:#b18a64;--ink:#302630;--ease:cubic-bezier(.2,.75,.2,1)}
+body{overflow-x:hidden}
+#readingProgress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#b18a64,#e5cba6);transform:scaleX(0);transform-origin:left;z-index:50;pointer-events:none}
+.nav a,.footer-bottom a,.underlink{transition:color .25s}
+.nav a:hover,.footer-bottom a:hover,.underlink:hover{color:#c8a77d}
+.cta,.light-cta,.outline-cta{position:relative;overflow:hidden;isolation:isolate;transition:color .3s,background .3s,transform .3s var(--ease)}
+.cta:hover,.light-cta:hover,.outline-cta:hover{transform:translateY(-3px)}
+.hero-photo img{animation:photoArrive 1.3s var(--ease) both}
+@keyframes photoArrive{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+.collection img,.product-image img{transition:transform .65s var(--ease)}
+.collection:hover img,.product-card:hover .product-image img{transform:scale(1.035);opacity:1;filter:none}
+.collection,.product-card{transition:transform .35s var(--ease),box-shadow .35s}
+.collection:hover{transform:translateY(-4px)}
+.product-card{border-radius:3px}
+.product-image{border-radius:4px;isolation:isolate}
+.product-card:hover .product-image{box-shadow:0 10px 28px #30263020}
+.add{border-radius:2px;background:#f6f1ebed;transition:background .25s,color .25s,transform .25s}
+.add:hover{background:var(--ink);color:white;transform:translateY(-2px)}
+.wish:hover{transform:scale(1.1)}
+.wish.liked{animation:heartPop .35s var(--ease)}
+@keyframes heartPop{50%{transform:scale(1.22)}}
+.quick-view{position:absolute;bottom:56px;right:12px;border:1px solid #ffffff90;background:#302630d9;color:white;border-radius:20px;padding:7px 12px;font-size:9px;cursor:pointer;opacity:0;transform:translateY(5px);transition:.25s}
+.product-card:hover .quick-view,.product-card:focus-within .quick-view{opacity:1;transform:none}
+.product-image:focus-within .add{opacity:1}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.filters button{transition:color .2s,border-color .2s}
+#previewDialog{border:0;padding:0;background:#f6f1eb;color:var(--ink);width:min(760px,92vw);max-height:90vh;overflow:auto;box-shadow:0 20px 70px #0004}
+#previewDialog[open]{animation:dialogIn .3s var(--ease)}
+#previewDialog::backdrop{background:#211a2099;backdrop-filter:blur(3px)}
+@keyframes dialogIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.preview-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.preview-layout img{width:100%;aspect-ratio:1;object-fit:contain;background:#eee9e3}
+.preview-copy{padding:35px}
+.preview-copy h2{font:34px/1.1 "Playfair Display",serif;margin:10px 0}
+.preview-copy button{background:var(--ink);color:white;border:0;padding:14px 20px;cursor:pointer;margin-top:15px}
+#previewDialog .close{z-index:2;background:#f6f1eb;border-radius:50%;width:38px;height:38px;right:12px;top:12px;line-height:1}
+@media(max-width:620px){.quick-view{opacity:1;transform:none;bottom:46px}.preview-layout{grid-template-columns:1fr}.preview-layout img{max-height:40vh}.preview-copy{padding:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal,.reveal-section{opacity:1!important;transform:none!important}}
+
+.search-results{display:grid;gap:5px;margin-top:18px;max-height:40vh;overflow:auto}
+.search-results button{display:flex;align-items:center;gap:14px;border:0;background:#eee6df;padding:7px;text-align:left;cursor:pointer;color:#302630}
+.search-results button:hover{background:#e3d6cb}
+.search-results img{width:42px;height:42px;object-fit:contain;background:#f1eee9}
+.search-results span{flex:1;font-family:"Playfair Display",serif;font-size:17px}
+.search-results small{padding-right:8px}
+
+/* Readable storefront typography */
+.topline{font-size:11px;letter-spacing:1.2px;min-height:34px;height:auto;padding:7px 12px;text-align:center}
+.header{top:34px;height:88px}
+.nav a,.nav button{font-size:12px;letter-spacing:1px;font-weight:500}
+.nav{gap:clamp(16px,2vw,34px)}
+.nav sup{font-size:10px}
+.brand small{font-size:9px;letter-spacing:1.5px}
+.kicker,.hero .kicker,.atelier-copy .kicker{font-size:11px;letter-spacing:1.8px;line-height:1.5}
+.hero-desc,.manifesto>p:not(.kicker),.atelier-copy>p:not(.kicker),.newsletter>div>p:last-child,.section-head>p,.catalog-note{font-size:17px;line-height:1.65}
+.cta,.light-cta,.outline-cta,.underlink,.backtop{font-size:11px;letter-spacing:1px}
+.hero-edition,.hero-photo-caption,.vertical-note,.atelier-index,.quote-by{font-size:10px;letter-spacing:1.3px}
+.c-num,.filters button,.product-tag,.p-cat,.p-rating,.newsletter label,.overlay small,.bag-total,.footer-bottom{font-size:11px;letter-spacing:.8px}
+.c-title{font-size:clamp(23px,2.2vw,32px)}
+.p-name{font-size:clamp(19px,1.6vw,25px);line-height:1.25}
+.p-price{font-size:14px;font-weight:500}
+.p-cat{line-height:1.4}
+.p-rating{line-height:1.5}
+.add,.product-card:hover .add,.quick-view,.search-results small{font-size:11px;letter-spacing:.6px}
+.add{padding:13px 8px}
+.quick-view{bottom:62px}
+.newsletter small,.bag-panel>small,#formMessage{font-size:13px;line-height:1.5}
+.email-row input,.overlay input{font-size:18px}
+.overlay input{font-size:clamp(24px,4vw,38px)}
+.bag-line,.toast{font-size:14px}
+.footer-bottom{line-height:1.6}
+@media(max-width:1100px){
+ .nav{gap:14px}
+ .nav a,.nav button{font-size:11px;letter-spacing:.6px}
+ .brand small{font-size:8px}
+}
+@media(max-width:620px){
+ .topline{font-size:9px;letter-spacing:.6px}
+ .header{height:72px;top:34px}
+ .brand small{font-size:7px;letter-spacing:.7px}
+ .hero-desc,.manifesto>p:not(.kicker),.atelier-copy>p:not(.kicker),.newsletter>div>p:last-child,.section-head>p,.catalog-note{font-size:16px}
+ .kicker,.hero .kicker,.atelier-copy .kicker{font-size:10px}
+ .c-num,.p-cat,.p-rating,.product-tag{font-size:9px;letter-spacing:.4px}
+ .p-name{font-size:19px}
+ .product-meta{flex-wrap:wrap;gap:3px 8px}
+ .p-price,.add,.quick-view{font-size:11px}
+ .footer-bottom{font-size:10px}
+}
+
+@media(min-width:1101px){
+ .nav a,.nav button{font-size:14px;letter-spacing:.8px}
+ .topline{font-size:12px}
+ .brand{font-size:40px}
+ .brand small{font-size:10px}
+}
+#searchOpen{display:inline-flex;align-items:center;justify-content:center;padding:8px}
+#searchOpen svg{display:block}
+@media(max-width:620px){#searchOpen{padding:4px}}
