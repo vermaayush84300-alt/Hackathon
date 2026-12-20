@@ -79,8 +79,8 @@
    progress.style.animation="none";
    void progress.offsetWidth;
    if(running){
-     progress.style.animation="heroProgress 6s linear forwards";
-     timer=setTimeout(()=>{show(index+1);schedule()},6000);
+     progress.style.animation="heroProgress 5s linear forwards";
+     timer=setTimeout(()=>{show(index+1);schedule()},5000);
    }
  }
  function go(n){show(n);schedule()}
@@ -105,4 +105,5 @@
  reduced.addEventListener("change",schedule);
  show(0);schedule();
 })();
+
 
