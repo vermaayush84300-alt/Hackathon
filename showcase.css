@@ -195,3 +195,8 @@
 .showcase-slide.is-current .showcase-photo{animation:showcaseImageIn .45s ease both}
 @keyframes showcaseImageIn{from{opacity:.65}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.showcase-slide.is-current .showcase-photo{animation:none}}
+
+/* Keep the full portrait locket photograph visible */
+.product-open:has(img[src*="gold-locket-necklaces"]) img,
+.preview-layout img[src*="gold-locket-necklaces"],
+.curator-image img[src*="gold-locket-necklaces"]{object-fit:contain;background:#f7f7f7;transform:none!important}
